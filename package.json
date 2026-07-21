@@ -1,0 +1,30 @@
+{
+  "name": "telegram-ladder-game",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram Mini App: 1v1 ladder (Amidakuji) betting game with practice and real TON modes",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.4",
+    "@tonconnect/ui-react": "^2.0.9",
+    "@ton/ton": "^15.1.0",
+    "@ton/crypto": "^3.3.0",
+    "next": "14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.5.4",
+    "vitest": "^2.1.1"
+  }
+}
